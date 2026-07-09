@@ -1,0 +1,2 @@
+# Accelerated-Depreciation-Calculator-for-Real-Estate-Tax-Savings-Bonus-Depreciation-Calculator
+The accelerated depreciation calculator helps commercial real estate owners estimate potential first-year tax savings through bonus depreciation and cost segregation. Quickly evaluate depreciation deductions, improve cash flow, and gain valuable insights to support smarter investment and tax planning decisions.
